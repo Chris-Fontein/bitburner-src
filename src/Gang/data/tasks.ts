@@ -336,7 +336,7 @@ export const gangMemberTasksMetadata: IGangMemberTaskMetadata[] = [
   {
     desc: "Assign this gang member to be a vigilante and protect the city from criminals<br><br>Decreases wanted level",
     isCombat: true,
-    isHacking: true,
+    isHacking: false,
     name: GangTaskNameEnum.VigilanteJustice,
     params: {
       baseWanted: -0.001,
